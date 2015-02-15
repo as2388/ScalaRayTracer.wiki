@@ -13,12 +13,12 @@
 5. Coloured Lights
 <img src="https://dl.dropboxusercontent.com/u/60694349/GitHub/ScalaRayTracer/Building%20an%20image/5.png" />
 
-1. Anti-Aliasing
+6. Anti-Aliasing
 <img src="https://dl.dropboxusercontent.com/u/60694349/GitHub/ScalaRayTracer/Building%20an%20image/6.png" />
 
-1. Soft Shadows
+7. Soft Shadows
 <img src="https://dl.dropboxusercontent.com/u/60694349/GitHub/ScalaRayTracer/Building%20an%20image/7.png" />
 
-1. Depth of Field
+8. Depth of Field
 <img src="https://dl.dropboxusercontent.com/u/60694349/GitHub/ScalaRayTracer/Building%20an%20image/8.png" />
 
